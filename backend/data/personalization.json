@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "nextEventId": 33,
+    "nextClassificationId": 9
+  },
+  "sessions": [
+    {
+      "id": "sess-rsvfqe5f",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:32:19.741Z",
+      "updated_at": "2026-07-08T06:32:19.741Z"
+    },
+    {
+      "id": "sess-qmxemzip",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:32:39.610Z",
+      "updated_at": "2026-07-08T06:32:39.610Z"
+    },
+    {
+      "id": "sess-aq3ualop",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:32:51.930Z",
+      "updated_at": "2026-07-08T06:32:51.930Z"
+    },
+    {
+      "id": "sess-h8tz49t2",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:32:54.248Z",
+      "updated_at": "2026-07-08T06:32:54.248Z"
+    },
+    {
+      "id": "sess-opjp71tu",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 2,
+      "created_at": "2026-07-08T06:32:56.693Z",
+      "updated_at": "2026-07-08T06:32:56.693Z"
+    },
+    {
+      "id": "sess-uzdf2mmm",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:36:02.368Z",
+      "updated_at": "2026-07-08T06:36:02.368Z"
+    },
+    {
+      "id": "sess-zi243urm",
+      "user_id": null,
+      "is_returning_visitor": 0,
+      "past_purchase_count": 0,
+      "created_at": "2026-07-08T06:36:11.744Z",
+      "updated_at": "2026-07-08T06:36:11.744Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "session_id": "sess-rsvfqe5f",
+      "type": "page_view",
+      "ts": "2026-07-08T06:32:19.742Z",
+      "meta": null
+    },
+    {
+      "id": 2,
+      "session_id": "sess-qmxemzip",
+      "type": "session_start",
+      "ts": "2026-07-08T06:17:39.600Z",
+      "meta": null
+    },
+    {
+      "id": 3,
+      "session_id": "sess-qmxemzip",
+      "type": "product_view",
+      "ts": "2026-07-08T06:17:59.600Z",
+      "meta": {
+        "category": "backpacks",
+        "productId": "bp-301"
+      }
+    },
+    {
+      "id": 4,
+      "session_id": "sess-qmxemzip",
+      "type": "product_view",
+      "ts": "2026-07-08T06:18:36.600Z",
+      "meta": {
+        "category": "backpacks",
+        "productId": "bp-302"
+      }
+    },
+    {
+      "id": 5,
+      "session_id": "sess-qmxemzip",
+      "type": "filter_applied",
+      "ts": "2026-07-08T06:19:09.600Z",
+      "meta": {
+        "filter": "price_low_high"
+      }
+    },
+    {
+      "id": 6,
+      "session_id": "sess-qmxemzip",
+      "type": "product_view",
+      "ts": "2026-07-08T06:19:35.600Z",
+      "meta": {
+        "category": "backpacks",
+        "productId": "bp-301"
+      }
+    },
+    {
+      "id": 7,
+      "session_id": "sess-qmxemzip",
+      "type": "review_view",
+      "ts": "2026-07-08T06:19:48.600Z",
+      "meta": {
+        "productId": "bp-301"
+      }
+    },
+    {
+      "id": 8,
+      "session_id": "sess-qmxemzip",
+      "type": "product_view",
+      "ts": "2026-07-08T06:20:27.600Z",
+      "meta": {
+        "category": "backpacks",
+        "productId": "bp-302"
+      }
+    },
+    {
+      "id": 9,
+      "session_id": "sess-qmxemzip",
+      "type": "search",
+      "ts": "2026-07-08T06:32:48.300Z",
+      "meta": null
+    },
+    {
+      "id": 10,
+      "session_id": "sess-aq3ualop",
+      "type": "session_start",
+      "ts": "2026-07-08T06:17:51.922Z",
+      "meta": null
+    },
+    {
+      "id": 11,
+      "session_id": "sess-aq3ualop",
+      "type": "product_view",
+      "ts": "2026-07-08T06:18:11.922Z",
+      "meta": {
+        "category": "jackets",
+        "productId": "jk-202"
+      }
+    },
+    {
+      "id": 12,
+      "session_id": "sess-aq3ualop",
+      "type": "coupon_page_view",
+      "ts": "2026-07-08T06:19:00.922Z",
+      "meta": null
+    },
+    {
+      "id": 13,
+      "session_id": "sess-aq3ualop",
+      "type": "add_to_cart",
+      "ts": "2026-07-08T06:19:19.922Z",
+      "meta": {
+        "productId": "jk-201"
+      }
+    },
+    {
+      "id": 14,
+      "session_id": "sess-aq3ualop",
+      "type": "apply_coupon",
+      "ts": "2026-07-08T06:19:43.922Z",
+      "meta": {
+        "code": "SAVE10"
+      }
+    },
+    {
+      "id": 15,
+      "session_id": "sess-aq3ualop",
+      "type": "coupon_invalid",
+      "ts": "2026-07-08T06:20:16.922Z",
+      "meta": {
+        "code": "SAVE10"
+      }
+    },
+    {
+      "id": 16,
+      "session_id": "sess-h8tz49t2",
+      "type": "session_start",
+      "ts": "2026-07-08T06:17:54.242Z",
+      "meta": null
+    },
+    {
+      "id": 17,
+      "session_id": "sess-h8tz49t2",
+      "type": "product_view",
+      "ts": "2026-07-08T06:18:12.242Z",
+      "meta": {
+        "category": "accessories",
+        "productId": "ac-403"
+      }
+    },
+    {
+      "id": 18,
+      "session_id": "sess-h8tz49t2",
+      "type": "add_to_cart",
+      "ts": "2026-07-08T06:18:30.242Z",
+      "meta": {
+        "productId": "ac-402"
+      }
+    },
+    {
+      "id": 19,
+      "session_id": "sess-h8tz49t2",
+      "type": "checkout_start",
+      "ts": "2026-07-08T06:19:13.242Z",
+      "meta": null
+    },
+    {
+      "id": 20,
+      "session_id": "sess-h8tz49t2",
+      "type": "exit_intent",
+      "ts": "2026-07-08T06:19:32.242Z",
+      "meta": null
+    },
+    {
+      "id": 21,
+      "session_id": "sess-h8tz49t2",
+      "type": "checkout_abandon",
+      "ts": "2026-07-08T06:19:54.242Z",
+      "meta": null
+    },
+    {
+      "id": 22,
+      "session_id": "sess-opjp71tu",
+      "type": "session_start",
+      "ts": "2026-07-08T06:17:56.685Z",
+      "meta": null
+    },
+    {
+      "id": 23,
+      "session_id": "sess-opjp71tu",
+      "type": "product_view",
+      "ts": "2026-07-08T06:18:20.685Z",
+      "meta": {
+        "category": "running-shoes",
+        "productId": "rs-102"
+      }
+    },
+    {
+      "id": 24,
+      "session_id": "sess-opjp71tu",
+      "type": "add_to_cart",
+      "ts": "2026-07-08T06:19:02.685Z",
+      "meta": {
+        "productId": "rs-103"
+      }
+    },
+    {
+      "id": 25,
+      "session_id": "sess-opjp71tu",
+      "type": "purchase",
+      "ts": "2026-07-08T06:19:26.685Z",
+      "meta": {
+        "orderId": "ord-3878"
+      }
+    },
+    {
+      "id": 26,
+      "session_id": "sess-uzdf2mmm",
+      "type": "purchase",
+      "ts": "2026-07-08T06:36:02.369Z",
+      "meta": null
+    },
+    {
+      "id": 27,
+      "session_id": "sess-zi243urm",
+      "type": "session_start",
+      "ts": "2026-07-08T06:21:11.739Z",
+      "meta": null
+    },
+    {
+      "id": 28,
+      "session_id": "sess-zi243urm",
+      "type": "product_view",
+      "ts": "2026-07-08T06:21:50.739Z",
+      "meta": {
+        "category": "accessories",
+        "productId": "ac-402"
+      }
+    },
+    {
+      "id": 29,
+      "session_id": "sess-zi243urm",
+      "type": "add_to_cart",
+      "ts": "2026-07-08T06:22:33.739Z",
+      "meta": {
+        "productId": "ac-401"
+      }
+    },
+    {
+      "id": 30,
+      "session_id": "sess-zi243urm",
+      "type": "checkout_start",
+      "ts": "2026-07-08T06:23:09.739Z",
+      "meta": null
+    },
+    {
+      "id": 31,
+      "session_id": "sess-zi243urm",
+      "type": "exit_intent",
+      "ts": "2026-07-08T06:23:58.739Z",
+      "meta": null
+    },
+    {
+      "id": 32,
+      "session_id": "sess-zi243urm",
+      "type": "checkout_abandon",
+      "ts": "2026-07-08T06:24:28.739Z",
+      "meta": null
+    }
+  ],
+  "classifications": [
+    {
+      "id": 1,
+      "session_id": "sess-rsvfqe5f",
+      "state_id": "new_unclassified",
+      "confidence": 0.1,
+      "scores": {
+        "browser": 1,
+        "comparer": 0,
+        "discount_seeker": 0,
+        "cart_abandoner": 0,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Insufficient Signal from 1 events including page_view.",
+      "nudge": {
+        "headline": "Keep exploring",
+        "body": "Keep observing. Default to neutral, non-intrusive UX (no popups) until more signal accumulates.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:19.743Z"
+    },
+    {
+      "id": 2,
+      "session_id": "sess-qmxemzip",
+      "state_id": "comparer",
+      "confidence": 0.78,
+      "scores": {
+        "browser": 6,
+        "comparer": 13,
+        "discount_seeker": 0,
+        "cart_abandoner": 0,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Comparer from 7 events including session_start, product_view, filter_applied, review_view.",
+      "nudge": {
+        "headline": "Comparer nudge",
+        "body": "Surface a comparison table or \"why customers choose us\" module; highlight differentiators (warranty, reviews, delivery speed).",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:39.615Z"
+    },
+    {
+      "id": 3,
+      "session_id": "sess-qmxemzip",
+      "state_id": "comparer",
+      "confidence": 0.81,
+      "scores": {
+        "browser": 7,
+        "comparer": 15,
+        "discount_seeker": 0,
+        "cart_abandoner": 0,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Comparer from 8 events including session_start, product_view, filter_applied, review_view.",
+      "nudge": {
+        "headline": "Comparer nudge",
+        "body": "Surface a comparison table or \"why customers choose us\" module; highlight differentiators (warranty, reviews, delivery speed).",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:48.302Z"
+    },
+    {
+      "id": 4,
+      "session_id": "sess-aq3ualop",
+      "state_id": "discount_seeker",
+      "confidence": 0.8,
+      "scores": {
+        "browser": 2,
+        "comparer": 0,
+        "discount_seeker": 12,
+        "cart_abandoner": 4,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Discount Seeker from 6 events including session_start, product_view, coupon_page_view, add_to_cart.",
+      "nudge": {
+        "headline": "Discount Seeker nudge",
+        "body": "Trigger a time-boxed, targeted discount or free-shipping nudge rather than a sitewide banner, to protect margin.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:51.938Z"
+    },
+    {
+      "id": 5,
+      "session_id": "sess-h8tz49t2",
+      "state_id": "cart_abandoner",
+      "confidence": 0.88,
+      "scores": {
+        "browser": 2,
+        "comparer": 0,
+        "discount_seeker": 1,
+        "cart_abandoner": 15,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Cart Abandoner from 6 events including session_start, product_view, add_to_cart, checkout_start.",
+      "nudge": {
+        "headline": "Cart Abandoner nudge",
+        "body": "Trigger exit-intent modal with cart contents + urgency (stock/price hold) and schedule an abandoned-cart email/SMS sequence.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:54.256Z"
+    },
+    {
+      "id": 6,
+      "session_id": "sess-opjp71tu",
+      "state_id": "loyal_customer",
+      "confidence": 0.8,
+      "scores": {
+        "browser": 2,
+        "comparer": 0,
+        "discount_seeker": 0,
+        "cart_abandoner": 0,
+        "loyal_customer": 11
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Loyal Customer from 4 events including session_start, product_view, add_to_cart, purchase.",
+      "nudge": {
+        "headline": "Loyal Customer nudge",
+        "body": "Skip discount nudges; surface loyalty perks, early access, or replenishment reminders to protect LTV and margin.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:32:56.700Z"
+    },
+    {
+      "id": 7,
+      "session_id": "sess-uzdf2mmm",
+      "state_id": "new_unclassified",
+      "confidence": 0.1,
+      "scores": {
+        "browser": 0,
+        "comparer": 0,
+        "discount_seeker": 0,
+        "cart_abandoner": 0,
+        "loyal_customer": 5
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Insufficient Signal from 1 events including purchase.",
+      "nudge": {
+        "headline": "Keep exploring",
+        "body": "Keep observing. Default to neutral, non-intrusive UX (no popups) until more signal accumulates.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:36:02.370Z"
+    },
+    {
+      "id": 8,
+      "session_id": "sess-zi243urm",
+      "state_id": "cart_abandoner",
+      "confidence": 0.88,
+      "scores": {
+        "browser": 2,
+        "comparer": 0,
+        "discount_seeker": 1,
+        "cart_abandoner": 15,
+        "loyal_customer": 0
+      },
+      "explanation": "Rule engine fallback (no LLM key configured): classified as Cart Abandoner from 6 events including session_start, product_view, add_to_cart, checkout_start.",
+      "nudge": {
+        "headline": "Cart Abandoner nudge",
+        "body": "Trigger exit-intent modal with cart contents + urgency (stock/price hold) and schedule an abandoned-cart email/SMS sequence.",
+        "channel": "on_site_modal"
+      },
+      "source": "fallback",
+      "created_at": "2026-07-08T06:36:11.751Z"
+    }
+  ]
+}
